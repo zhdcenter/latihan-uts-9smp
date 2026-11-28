@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Latihan UTS Bahasa Inggris Kelas 9</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Segoe UI,Arial,sans-serif;background:#f1f5fb;color:#1e293b;line-height:1.55}
+header{background:linear-gradient(135deg,#2563eb,#7c3aed);color:#fff;padding:28px 16px;text-align:center}
+header h1{margin:0 0 6px;font-size:1.7rem}main{max-width:860px;margin:auto;padding:16px}
+.card{background:#fff;border-radius:14px;padding:18px;margin:14px 0;box-shadow:0 2px 8px #0001}
+h2{color:#2563eb;margin-top:0}.mat{border-left:4px solid #7c3aed;padding:6px 12px;margin:10px 0;background:#f8f5ff;border-radius:6px}
+.mat b{color:#5b21b6}.tag{display:inline-block;background:#e0e7ff;color:#3730a3;border-radius:20px;padding:2px 10px;font-size:.75rem;margin-bottom:6px}
+.opt{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 12px;border:2px solid #e2e8f0;border-radius:10px;background:#fff;cursor:pointer;font-size:1rem}
+.opt:hover:not([disabled]){border-color:#2563eb;background:#eff6ff}.opt.ok{background:#dcfce7;border-color:#16a34a}.opt.bad{background:#fee2e2;border-color:#dc2626}
+.exp{display:none;margin-top:10px;padding:10px 12px;background:#fefce8;border-left:4px solid #eab308;border-radius:6px;font-size:.95rem}
+.q.done .exp{display:block}.psg{background:#f1f5f9;border-radius:8px;padding:10px;font-style:italic;margin-bottom:8px}
+.bar{position:sticky;top:0;background:#fff;padding:10px 16px;box-shadow:0 2px 6px #0002;z-index:5;display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.prog{flex:1;min-width:120px;height:10px;background:#e2e8f0;border-radius:6px;overflow:hidden}.prog i{display:block;height:100%;width:0;background:#16a34a;transition:.3s}
+button.main{background:#2563eb;color:#fff;border:0;padding:9px 16px;border-radius:8px;cursor:pointer;font-size:.95rem}
+#res{display:none;text-align:center}#res .sc{font-size:3rem;font-weight:700;color:#2563eb}
+</style></head><body>
+<header><h1>📘 Latihan UTS Bahasa Inggris</h1><div>Kelas 9 SMP • 50 Soal Pilihan Ganda + Pembahasan</div></header>
+<div class="bar"><span>Terjawab: <b id="ans">0</b>/50 • Benar: <b id="cor">0</b></span><div class="prog"><i id="pb"></i></div><button class="main" onclick="finish()">Lihat Hasil</button><button class="main" style="background:#64748b" onclick="location.reload()">Ulangi</button></div>
+<main>
+<div class="card"><h2>📑 Outline Materi</h2><ol>
+<li>Tenses (Soal 1–7)</li><li>Conditional Sentences (8–10)</li><li>Passive Voice (11–13)</li><li>Modals (14–16)</li><li>Degrees of Comparison (17–19)</li><li>Reported Speech (20–21)</li><li>Relative Clauses (22–23)</li><li>Gerund &amp; Infinitive (24–25)</li><li>Conjunctions (26–27)</li><li>Functional Expressions (28–31)</li><li>Text Types (32–35)</li><li>Reading: Announcement, Descriptive, Narrative, Procedure (36–42, 46)</li><li>Vocabulary (43–45)</li><li>Grammar Lainnya: Question Tag, Preposition, Quantifier, Sentence Structure (47–50)</li></ol></div>
+<div class="card"><h2>📝 Penjelasan Singkat Materi</h2>
+<div class="mat"><b>Tenses.</b> Simple Present (kebiasaan/fakta: S + V1/V-s). Present Continuous (sedang terjadi: am/is/are + V-ing). Simple Past (lampau: V2). Past Continuous (was/were + V-ing, aksi berlangsung saat aksi lain terjadi). Present Perfect (have/has + V3). Past Perfect (had + V3, terjadi lebih dulu dari aksi lampau lain). Simple Future (will + V1).</div>
+<div class="mat"><b>Conditional.</b> Type 1: If + present, will + V1 (mungkin terjadi). Type 2: If + past, would + V1 (khayalan; to be = were). Type 3: If + had + V3, would have + V3 (penyesalan masa lalu).</div>
+<div class="mat"><b>Passive Voice.</b> Rumus: be + V3. Present: is/are + V3; Past: was/were + V3; Continuous: is/are being + V3; Perfect: has/have been + V3.</div>
+<div class="mat"><b>Modals.</b> must (keharusan), should (saran), may/can (izin), might (kemungkinan kecil), mustn't (larangan).</div>
+<div class="mat"><b>Comparison.</b> Positive: as … as. Comparative: -er / more + adj + than. Superlative: the -est / the most + adj.</div>
+<div class="mat"><b>Reported Speech.</b> Tense mundur satu tingkat (am → was, live → lived, will → would) dan kata keterangan menyesuaikan. Pertanyaan memakai urutan kalimat berita.</div>
+<div class="mat"><b>Relative Clause.</b> who (orang), which (benda/hewan), whose (kepemilikan), whom (objek orang), where (tempat).</div>
+<div class="mat"><b>Gerund &amp; Infinitive.</b> enjoy, finish, mind + V-ing; decide, want, hope, plan + to V1.</div>
+<div class="mat"><b>Conjunctions.</b> but, so, because, although, however, unless, while, when.</div>
+<div class="mat"><b>Functional Expressions.</b> Congratulating, offering, apologizing, asking opinion, with typical responses.</div>
+<div class="mat"><b>Text Types.</b> Narrative (Orientation–Complication–Resolution, simple past), Descriptive (Identification–Description, simple present), Recount (Orientation–Events–Reorientation, simple past), Procedure (Goal–Materials–Steps, imperative), Announcement (info acara, waktu, tempat).</div>
+<div class="mat"><b>Strategi membaca.</b> Baca pertanyaan dahulu, cari kata kunci di teks, perhatikan referensi (he, it, they) dan sinonim/antonim dari konteks.</div></div>
+<div id="qs"></div>
+<div class="card" id="res"><h2>🎯 Hasil Latihan</h2><div class="sc" id="sc"></div><p id="msg"></p></div>
+</main>
+<script>
+const P1="<b>Announcement:</b> The school library will be closed on Monday, 5 May, for renovation. It will reopen on Wednesday. Students must return all borrowed books by Friday.";
+const P2="Mount Bromo is a famous volcano in East Java. It is about 2,329 metres high. Every year, thousands of tourists come to watch the sunrise from Mount Penanjakan. The air is very cold in the morning.";
+const P3="Once upon a time, a clever mouse lived near a farm. One day, a cat chased him. The mouse ran into a small hole and the cat could not enter. The mouse was safe.";
+const P4="<b>How to Make Tea:</b> First, boil some water. Then, put a tea bag in a cup. Next, pour the hot water into the cup. Finally, add sugar if you like.";
+// [topik, passage, soal, opsi, indeksJawaban, pembahasan]
+const D=[
+["Tenses","","She ___ to school every day by bike.",["go","goes","going","went"],1,"'Every day' menandakan simple present. Subjek 'she' butuh verb + s: goes."],
+["Tenses","","Yesterday, we ___ a football match at the school field.",["watch","watched","have watched","are watching"],1,"'Yesterday' = simple past, jadi watched."],
+["Tenses","","Rina ___ in Bandung for three years.",["lives","lived","has lived","is living"],2,"'For three years' (masih berlangsung sampai sekarang) memakai present perfect: has lived."],
+["Tenses","","Look! The children ___ in the park now.",["play","are playing","played","have played"],1,"'Look!' dan 'now' menunjukkan present continuous: are playing."],
+["Tenses","","Tomorrow, I ___ my grandparents.",["visited","visit","will visit","have visited"],2,"'Tomorrow' = masa depan, memakai will + V1: will visit."],
+["Tenses","","While I ___ TV, the phone rang.",["watched","was watching","watch","am watching"],1,"Aksi yang sedang berlangsung lalu terpotong aksi lain memakai past continuous: was watching."],
+["Tenses","","By the time we arrived, the movie ___.",["starts","has started","had started","was starting"],2,"Film mulai lebih dulu daripada kedatangan kita (keduanya lampau), jadi past perfect: had started."],
+["Conditional","","If it rains tomorrow, we ___ the picnic.",["cancel","will cancel","would cancel","cancelled"],1,"Conditional type 1 (If + present, will + V1): will cancel."],
+["Conditional","","If I ___ a bird, I would fly to you.",["am","was","were","be"],2,"Conditional type 2 (khayalan) memakai 'were' untuk semua subjek."],
+["Conditional","","If she had studied harder, she ___ the exam.",["would pass","will pass","would have passed","passes"],2,"Type 3 (If + had + V3) berpasangan dengan would have + V3: would have passed."],
+["Passive Voice","","The window ___ by the boy yesterday.",["broke","was broken","is broken","has broke"],1,"Kalimat pasif lampau: was/were + V3. Window tunggal, jadi was broken."],
+["Passive Voice","","English ___ in many countries.",["speaks","is spoken","spoke","are spoken"],1,"Pasif simple present: is/are + V3. 'English' tunggal, jadi is spoken."],
+["Passive Voice","","They are building a new library. → ___",["A new library is being built.","A new library was built.","A new library is built.","A new library has been built."],0,"Present continuous pasif: is/are being + V3 → is being built."],
+["Modals","","You ___ wear a helmet when riding a motorbike. It is the law.",["may","must","might","could"],1,"Aturan hukum = keharusan, memakai must."],
+["Modals","","'___ I borrow your pen?'",["Must","Should","May","Will"],2,"Meminta izin dengan sopan memakai May I ...?"],
+["Modals","","You look tired. You ___ get some rest.",["should","can't","mustn't","needn't"],0,"Memberi saran memakai should."],
+["Comparison","","Mount Everest is ___ mountain in the world.",["high","higher","the highest","most high"],2,"Dibandingkan seluruh dunia = superlative: the highest."],
+["Comparison","","This book is ___ than that one.",["more interesting","most interesting","interesting","the more interesting"],0,"Adjective panjang (3 suku kata) pada comparative memakai more + adj + than."],
+["Comparison","","Ani is as ___ as her sister.",["tall","taller","tallest","more tall"],0,"Pola 'as ... as' memakai bentuk dasar adjective: tall."],
+["Reported Speech","","Tom said, 'I am hungry.' → Tom said that he ___ hungry.",["is","was","were","will be"],1,"Tense mundur: am → was, dan 'I' menjadi 'he'."],
+["Reported Speech","","She asked me, 'Where do you live?' → She asked me where I ___.",["live","lived","do live","lives"],1,"Pertanyaan dilaporkan memakai urutan kalimat berita dan tense mundur: live → lived."],
+["Relative Clause","","The girl ___ is sitting there is my cousin.",["which","whose","who","whom"],2,"Pengganti orang sebagai subjek: who."],
+["Relative Clause","","This is the book ___ I bought yesterday.",["who","which","whose","where"],1,"Pengganti benda: which."],
+["Gerund & Infinitive","","She enjoys ___ novels in her free time.",["read","to read","reading","reads"],2,"Enjoy diikuti gerund (V-ing): reading."],
+["Gerund & Infinitive","","He decided ___ a new bike.",["buy","buying","to buy","bought"],2,"Decide diikuti to-infinitive: to buy."],
+["Conjunctions","","I was tired, ___ I finished my work.",["but","so","because","however"],0,"Ada pertentangan (lelah tetapi tetap selesai), jadi but."],
+["Conjunctions","","___ it was raining heavily, they continued the match.",["Because","Although","So","Unless"],1,"Although = meskipun, menunjukkan kontras."],
+["Expressions","","A: 'Congratulations on winning the contest!' B: '___'",["You're welcome.","Thank you.","I'm sorry.","Never mind."],1,"Ucapan selamat dibalas dengan Thank you."],
+["Expressions","","'Would you like some tea?' Pilih respons yang menerima tawaran.",["Yes, please.","No, I don't.","Yes, I do.","I'd like to not."],0,"Menerima tawaran: Yes, please. / Yes, I'd love to."],
+["Expressions","","'I'm sorry I'm late.' Respons yang tepat:",["That's all right.","Congratulations!","Good luck.","You're welcome."],0,"Menerima permintaan maaf: That's all right / No problem."],
+["Expressions","","Ungkapan yang digunakan untuk menanyakan pendapat:",["What do you think about this plan?","How are you?","Where is it?","What time is it?"],0,"'What do you think about...?' menanyakan opini."],
+["Text Types","","Tujuan utama descriptive text adalah ...",["menggambarkan orang, tempat, atau benda tertentu","menjelaskan langkah-langkah","menghibur lewat cerita bermasalah","mengumumkan acara"],0,"Descriptive text menggambarkan sesuatu secara spesifik."],
+["Text Types","","Struktur generik narrative text adalah ...",["Goal – Materials – Steps","Orientation – Complication – Resolution","Identification – Description","Title – Event – Reorientation"],1,"Narrative: Orientation, Complication, Resolution (kadang Coda)."],
+["Text Types","","Kalimat berikut yang berasal dari procedure text adalah ...",["Mix the flour and eggs.","She went to Bali last year.","The cat is very cute.","Once upon a time, there was a king."],0,"Procedure text memakai kalimat perintah (imperative)."],
+["Text Types","","Recount text terutama memakai tense ...",["simple past","simple future","present continuous","simple present"],0,"Recount menceritakan pengalaman lampau: simple past."],
+["Reading: Announcement","","Teks: "+P1+"<br><br>Kapan perpustakaan dibuka kembali?",["Monday","Tuesday","Wednesday","Friday"],2,"Teks: 'It will reopen on Wednesday.'"],
+["Reading: Announcement","","Teks: "+P1+"<br><br>What must students do by Friday?",["Clean the library","Return borrowed books","Buy new books","Renovate the library"],1,"Teks: 'Students must return all borrowed books by Friday.'"],
+["Reading: Descriptive","","Teks: "+P2+"<br><br>What is the text about?",["A famous volcano in East Java","A trip to Bali","How to climb a mountain","A farmer's story"],0,"Kalimat pertama mengidentifikasi topik: Mount Bromo."],
+["Reading: Descriptive","","Teks: "+P2+"<br><br>Why do tourists go to Mount Penanjakan?",["To buy souvenirs","To watch the sunrise","To swim","To study volcanoes"],1,"Teks: '...come to watch the sunrise from Mount Penanjakan.'"],
+["Reading: Descriptive","","Teks: "+P2+"<br><br>The word 'famous' is closest in meaning to ...",["unknown","well-known","dangerous","tiny"],1,"Famous = terkenal = well-known."],
+["Reading: Narrative","","Teks: "+P3+"<br><br>What was the mouse's problem?",["He was lost","He was chased by a cat","He had no food","He was sick"],1,"Teks: 'a cat chased him.' (komplikasi)."],
+["Reading: Narrative","","Teks: "+P3+"<br><br>'...the cat could not enter.' The word 'enter' means ...",["go into","go away","look at","run from"],0,"Enter = masuk = go into."],
+["Vocabulary","","Synonym of 'huge' is ...",["tiny","big","narrow","weak"],1,"Huge = sangat besar, bersinonim dengan big."],
+["Vocabulary","","Antonym of 'ancient' is ...",["old","modern","dirty","slow"],1,"Ancient = kuno; lawannya modern."],
+["Vocabulary","","A person who writes books is called an ...",["editor","author","actor","reader"],1,"Author = penulis buku."],
+["Reading: Procedure","","Teks: "+P4+"<br><br>What should we do after boiling the water?",["Add sugar","Pour hot water","Put a tea bag in a cup","Drink the tea"],2,"Urutan: boil → then put tea bag."],
+["Question Tag","","You are a student, ___?",["aren't you","are you","don't you","isn't you"],0,"Kalimat positif memakai tag negatif dengan to be yang sama: aren't you."],
+["Preposition","","She was born ___ 12 March 2010.",["in","at","on","by"],2,"Tanggal tertentu memakai on."],
+["Quantifier","","There isn't ___ milk in the fridge.",["some","any","many","few"],1,"Kalimat negatif + uncountable noun memakai any."],
+["Sentence Structure","","Which sentence is correct?",["He don't like fish.","He doesn't likes fish.","He doesn't like fish.","He not like fish."],2,"Setelah doesn't, verb kembali ke bentuk dasar: doesn't like."]
+];
+let ans=0,cor=0;const box=document.getElementById("qs");
+D.forEach((d,i)=>{const L="ABCD";const el=document.createElement("div");el.className="card q";
+let q=d[2],ps="";if(q.startsWith("Teks:")){const p=q.split("<br><br>");ps='<div class="psg">'+p[0].replace("Teks: ","")+'</div>';q=p[1];}
+el.innerHTML='<span class="tag">'+d[0]+' • Soal '+(i+1)+'</span>'+ps+'<div><b>'+(i+1)+'. '+q+'</b></div>'+
+d[3].map((o,j)=>'<button class="opt" data-j="'+j+'">'+L[j]+'. '+o+'</button>').join("")+
+'<div class="exp"><b>Jawaban: '+L[d[4]]+'.</b> '+d[5]+'</div>';
+el.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{if(el.classList.contains("done"))return;el.classList.add("done");
+const j=+b.dataset.j;ans++;if(j===d[4]){cor++;b.classList.add("ok")}else{b.classList.add("bad");el.querySelectorAll(".opt")[d[4]].classList.add("ok")}
+el.querySelectorAll(".opt").forEach(x=>x.disabled=true);upd()});box.appendChild(el)});
+function upd(){document.getElementById("ans").textContent=ans;document.getElementById("cor").textContent=cor;document.getElementById("pb").style.width=ans*2+"%"}
+function finish(){const r=document.getElementById("res");r.style.display="block";const s=Math.round(cor/50*100);
+document.getElementById("sc").textContent=s+" / 100";
+document.getElementById("msg").textContent=cor+" benar dari 50 soal ("+ans+" terjawab). "+(s>=80?"Luar biasa! Kamu siap UTS.":s>=60?"Bagus, pelajari lagi pembahasan soal yang salah.":"Ayo belajar lagi materi dan ulangi latihan.");
+r.scrollIntoView({behavior:"smooth"})}
+</script></body></html>
+```__
